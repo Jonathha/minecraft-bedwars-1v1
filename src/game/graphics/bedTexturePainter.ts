@@ -64,7 +64,8 @@ export function loadAndPaintBedPng(
       } else {
         ctx.fillStyle = '#3d2613';
         ctx.fillRect(0, 6, 16, 3);
-        const needFlip = (type === 'head_side_posX' || type === 'feet_side_posX') ? (team === 'red') : false;
+        const isPositiveXSide = type === 'head_side_posX' || type === 'feet_side_posX';
+        const needFlip = isPositiveXSide ? team === 'red' : team === 'blue';
         if (needFlip) {
           ctx.save(); ctx.translate(16, 0); ctx.scale(-1, 1); ctx.drawImage(img, 0, 7, 16, 9, 0, 0, 16, 9); ctx.restore();
         } else {
