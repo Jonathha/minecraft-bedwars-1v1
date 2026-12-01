@@ -48,9 +48,9 @@ function buildIslandBase(world: VoxelWorld) {
 }
 
 function buildPlaza(world: VoxelWorld) {
-  fillDisc(world, 0, 0, 8, 1, B.STONE);
-  fillDisc(world, 0, 0, 6, 1, B.WHITE_WOOL);
-  fillDisc(world, 0, 0, 2, 1, B.GOLD_BLOCK);
+  fillDisc(world, 0, 0, 8, 0, B.STONE);
+  fillDisc(world, 0, 0, 6, 0, B.WHITE_WOOL);
+  fillDisc(world, 0, 0, 2, 0, B.GOLD_BLOCK);
   for (let a = 0; a < 16; a++) {
     const angle = (a / 16) * Math.PI * 2;
     const x = Math.round(Math.cos(angle) * 7);
@@ -125,9 +125,9 @@ function buildTree(world: VoxelWorld, x: number, z: number, height = 6, spread =
 }
 
 function buildGarden(world: VoxelWorld, cx: number, cz: number) {
-  fillDisc(world, cx, cz, 10, 1, B.GRASS);
-  fillDisc(world, cx, cz, 7, 1, B.DIRT);
-  fillDisc(world, cx, cz, 6, 1, B.GRASS);
+  fillDisc(world, cx, cz, 10, 0, B.GRASS);
+  fillDisc(world, cx, cz, 7, 0, B.DIRT);
+  fillDisc(world, cx, cz, 6, 0, B.GRASS);
   for (const [dx, dz] of [[-6, -5], [6, -5], [-6, 5], [6, 5], [0, -8], [0, 8]] as const) {
     buildTree(world, cx + dx, cz + dz, 5, 2);
   }
@@ -140,7 +140,7 @@ function buildGarden(world: VoxelWorld, cx: number, cz: number) {
 }
 
 function buildLookout(world: VoxelWorld, cx: number, cz: number) {
-  fillDisc(world, cx, cz, 8, 1, B.BRICKS);
+  fillDisc(world, cx, cz, 8, 0, B.BRICKS);
   fillDisc(world, cx, cz, 6, 2, B.WHITE_WOOL);
   fillDisc(world, cx, cz, 3, 2, B.STONE);
   for (let y = 2; y <= 12; y++) {
