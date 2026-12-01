@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Search, X, Clock3, ShieldBan, ShieldAlert, Eye, CheckCircle2, Ban, ChevronDown, Mail, Inbox } from 'lucide-react';
 import type { MailboxReportItem } from '../types/mailbox';
 
@@ -62,6 +62,14 @@ export const LobbyMailboxModal: React.FC<LobbyMailboxModalProps> = ({ items, onC
   const [filter, setFilter] = useState<MailFilter>('all');
   const [search, setSearch] = useState('');
   const [expandedId, setExpandedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [onClose]);
 
   const sortedItems = useMemo(
     () => [...items].sort((a, b) => b.timestamp - a.timestamp),
