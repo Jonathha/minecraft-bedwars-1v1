@@ -40,6 +40,9 @@ export class VoxelWorld {
       return new THREE.MeshLambertMaterial({
         map: sourceMaterial.map || null,
         color: sourceMaterial.color?.clone(),
+        emissive: sourceMaterial.emissive?.clone(),
+        emissiveMap: sourceMaterial.emissiveMap || null,
+        emissiveIntensity: sourceMaterial.emissiveIntensity,
         alphaMap: sourceMaterial.alphaMap || null,
         alphaTest: sourceMaterial.alphaTest,
         transparent: sourceMaterial.transparent,
