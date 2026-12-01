@@ -54,6 +54,7 @@ function buildPlaza(world: VoxelWorld) {
     const angle = (a / 16) * Math.PI * 2;
     const x = Math.round(Math.cos(angle) * 7);
     const z = Math.round(Math.sin(angle) * 7);
+    put(world, x, 1, z, B.WOOD);
     put(world, x, 2, z, B.GLOWSTONE);
   }
   for (const sign of [-1, 1]) {
@@ -179,8 +180,8 @@ function buildWayfinding(world: VoxelWorld) {
     for (let distance = 15; distance <= 42; distance += 3) {
       const x = dx * distance;
       const z = dz * distance;
-      put(world, x, 1, z, B.GLOWSTONE);
-      put(world, x + (dx === 0 ? 1 : 0), 1, z + (dz === 0 ? 1 : 0), B.STONE);
+      put(world, x, 0, z, B.GLOWSTONE);
+      put(world, x + (dx === 0 ? 1 : 0), 0, z + (dz === 0 ? 1 : 0), B.STONE);
     }
   }
 }
