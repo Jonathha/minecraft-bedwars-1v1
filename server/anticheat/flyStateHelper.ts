@@ -1,5 +1,5 @@
 import { ServerPlayerData, Vector3D } from './types';
-import { checkServerFootprint } from './groundCheck';
+import { checkServerFootprint, findServerSupportTopY } from './groundCheck';
 
 export interface FlyState {
   prevPos: Vector3D;
@@ -56,8 +56,13 @@ export function updateFlyState(
   // Servidor só considera solo legítimo se houver bloco real do servidor sob os pés
   if (isStandingOnServerBlock) {
     player.airTicks = 0;
-    player.lastGroundY = newPos.y;
-    player.lastLegitGroundedPos = { ...newPos };
+    // Só atualiza o chão de referência quando os pés estão realmente no topo do bloco (não nos 0.75 acima dele),
+    // senão a altura medida no pulo começa de um chão já elevado.
+    const supportTopY = findServerSupportTopY(newPos.x, newPos.y, newPos.z, roomBlocks, 0.58);
+    if (supportTopY === null || newPos.y - supportTopY <= 0.15) {
+      player.lastGroundY = newPos.y;
+      player.lastLegitGroundedPos = { ...newPos };
+    }
     if (!player.lastSetbackTime || now - player.lastSetbackTime > 4000) {
       player.setbackStreak = 0;
     }
