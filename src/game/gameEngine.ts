@@ -225,7 +225,7 @@ export class GameEngine {
       return Math.max(1, Math.min(baseMax, baseMax * this.fullResolutionScale));
     }
     if (quality === 'medium') {
-      return Math.min(dpr, 1.75);
+      return Math.max(0.75, Math.min(dpr, 1.75) * this.fullResolutionScale);
     }
     return Math.min(dpr, 1.35);
   }
@@ -270,9 +270,9 @@ export class GameEngine {
   }
 
   public updateFullPerformance(delta: number) {
-    if (this.renderQuality !== 'high') return;
+    if (this.renderQuality !== 'high' && this.renderQuality !== 'medium') return;
 
-    if (!this.isSoftwareGl) {
+    if (this.renderQuality === 'high' && !this.isSoftwareGl) {
       this.shadowUpdateTimer += delta;
       const shadowInterval = this.state === 'menu' ? 0.066 : 0.033;
       if (this.world.shadowsDirty || this.shadowUpdateTimer >= shadowInterval) {
@@ -292,23 +292,38 @@ export class GameEngine {
     this.perfWindowFrames = 0;
 
     let nextScale = this.fullResolutionScale;
-    if (avgDelta > 0.022) {
-      this.perfHealthyWindows = 0;
-      nextScale = Math.max(0.65, this.fullResolutionScale - 0.12);
-    } else if (avgDelta < 0.0155 && this.fullResolutionScale < 1.0) {
-      this.perfHealthyWindows += 1;
-      if (this.perfHealthyWindows >= 2) {
-        nextScale = Math.min(1.0, this.fullResolutionScale + 0.1);
+    if (this.renderQuality === 'high') {
+      if (avgDelta > 0.022) {
+        this.perfHealthyWindows = 0;
+        nextScale = Math.max(0.65, this.fullResolutionScale - 0.12);
+      } else if (avgDelta < 0.0155 && this.fullResolutionScale < 1.0) {
+        this.perfHealthyWindows += 1;
+        if (this.perfHealthyWindows >= 2) {
+          nextScale = Math.min(1.0, this.fullResolutionScale + 0.1);
+          this.perfHealthyWindows = 0;
+        }
+      } else {
         this.perfHealthyWindows = 0;
       }
     } else {
-      this.perfHealthyWindows = 0;
+      if (avgDelta > 0.020) {
+        this.perfHealthyWindows = 0;
+        nextScale = Math.max(0.75, this.fullResolutionScale - 0.10);
+      } else if (avgDelta < 0.0155 && this.fullResolutionScale < 1.0) {
+        this.perfHealthyWindows += 1;
+        if (this.perfHealthyWindows >= 2) {
+          nextScale = Math.min(1.0, this.fullResolutionScale + 0.08);
+          this.perfHealthyWindows = 0;
+        }
+      } else {
+        this.perfHealthyWindows = 0;
+      }
     }
 
     if (Math.abs(nextScale - this.fullResolutionScale) >= 0.04) {
       const prevRatio = this.renderer.getPixelRatio();
       this.fullResolutionScale = nextScale;
-      const nextRatio = this.computeTargetPixelRatio('high');
+      const nextRatio = this.computeTargetPixelRatio(this.renderQuality);
       if (Math.abs(nextRatio - prevRatio) >= 0.05) {
         this.renderer.setPixelRatio(nextRatio);
         this.handleResize();
