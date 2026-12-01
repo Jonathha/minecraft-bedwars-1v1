@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Flag, Mail, Maximize2, Minimize2 } from 'lucide-react';
+import { Flag, Maximize2, Minimize2 } from 'lucide-react';
 import { GameState, HotbarItem, MatchInfo, ResourceCounts } from '../types/game';
 import { GameStatusBars } from './GameStatusBars';
 import { GameHotbar } from './GameHotbar';
+import { MailboxButton } from './MailboxButton';
 import { isCurrentlyFullscreen, isFullscreenSupported, toggleGameFullscreen } from '../utils/fullscreen';
 
 interface GameHudProps {
@@ -81,23 +82,7 @@ export const GameHud: React.FC<GameHudProps> = ({
               </strong>
             </div>
           </div>
-        ) : (
-          <div className="flex items-center gap-2 sm:gap-3 pointer-events-auto">
-            <div className="bg-stone-900/85 border border-stone-700/80 sm:border-2 rounded px-2 py-0.5 sm:px-3 sm:py-1 text-[10px] sm:text-xs text-stone-200 font-bold shadow">
-              🏰 LOBBY
-              <span className="hidden sm:inline"> PRINCIPAL</span>
-            </div>
-            {onPlay1v1 && (
-              <button
-                id="btn-hud-play-1v1"
-                onClick={onPlay1v1}
-                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] sm:text-xs md:text-sm px-2.5 py-1 sm:px-4 sm:py-1.5 rounded border border-emerald-400 shadow cursor-pointer transition flex items-center gap-1.5 active:scale-95"
-              >
-                <span>⚔️</span> JOGAR 1v1
-                <span className="hidden sm:inline"> BEDWARS</span>
-              </button>
-            )}
-          </div>
+        ) : null
         )}
 
         <div className="flex items-center gap-1.5 sm:gap-2">
@@ -149,29 +134,16 @@ export const GameHud: React.FC<GameHudProps> = ({
         </button>
       )}
 
-      {/* Corner Lobby Mailbox Button */}
       {state === 'lobby' && onOpenMailbox && (
-        <button
-          id="btn-lobby-mailbox"
-          type="button"
+        <MailboxButton
+          placement="lobby"
+          unreadCount={mailboxUnreadCount}
+          analyzingCount={mailboxAnalyzingCount}
           onClick={() => {
             document.exitPointerLock?.();
             onOpenMailbox();
           }}
-          className="fixed top-14 left-3 sm:top-16 sm:left-4 z-30 pointer-events-auto min-h-[38px] flex items-center gap-1.5 px-3 py-1.5 bg-stone-900/90 hover:bg-stone-800 text-stone-100 border border-stone-700/85 rounded-md text-xs font-semibold shadow-lg backdrop-blur-sm transition-colors cursor-pointer"
-        >
-          <Mail className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-          <span>Correio</span>
-          {mailboxUnreadCount > 0 ? (
-            <span className="px-1.5 py-0.5 rounded bg-red-600 text-white text-[10px] font-bold tabular-nums leading-none">
-              {mailboxUnreadCount}
-            </span>
-          ) : mailboxAnalyzingCount > 0 ? (
-            <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[10px] font-bold tabular-nums leading-none">
-              {mailboxAnalyzingCount}
-            </span>
-          ) : null}
-        </button>
+        />
       )}
 
       {/* FreeCam Active Banner */}
@@ -194,7 +166,7 @@ export const GameHud: React.FC<GameHudProps> = ({
       )}
 
       {/* Center Reticle / Crosshair */}
-      {!isRespawning && (
+      {!isRespawning && isMatch && (
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center pointer-events-none">
           <div className="w-4 h-[2px] bg-white/80 shadow-[0_0_1px_#000]" />
           <div className="h-4 w-[2px] bg-white/80 absolute shadow-[0_0_1px_#000]" />
@@ -202,7 +174,7 @@ export const GameHud: React.FC<GameHudProps> = ({
       )}
 
       {/* Bottom Section: Minecraft Status Bars & Hotbar */}
-      {!isRespawning && (
+      {!isRespawning && isMatch && (
         <div className="relative z-30 w-full flex flex-col items-center gap-1 mb-1 pointer-events-none">
           {isMatch && <GameStatusBars health={health} />}
           <GameHotbar hotbar={hotbar} selectedSlot={selectedSlot} onSelectSlot={onSelectSlot} />
