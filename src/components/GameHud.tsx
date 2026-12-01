@@ -19,7 +19,6 @@ interface GameHudProps {
   isRespawning?: boolean;
   onExitFreeCam?: () => void;
   onSelectSlot: (index: number) => void;
-  onPlay1v1?: () => void;
   onOpenReport?: () => void;
   mailboxUnreadCount?: number;
   mailboxAnalyzingCount?: number;
@@ -27,7 +26,7 @@ interface GameHudProps {
 }
 
 export const GameHud: React.FC<GameHudProps> = ({
-  state, health, resources, matchInfo, hotbar, selectedSlot, freeCamEnabled, hurtActive, shieldActive, isRespawning, onExitFreeCam, onSelectSlot, onPlay1v1, onOpenReport, mailboxUnreadCount = 0, mailboxAnalyzingCount = 0, onOpenMailbox
+  state, health, resources, matchInfo, hotbar, selectedSlot, freeCamEnabled, hurtActive, shieldActive, isRespawning, onExitFreeCam, onSelectSlot, onOpenReport, mailboxUnreadCount = 0, mailboxAnalyzingCount = 0, onOpenMailbox
 }) => {
   const isMatch = state === 'match' || state === 'ended';
   const [canFullscreen] = useState(() => isFullscreenSupported());
