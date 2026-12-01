@@ -38,11 +38,10 @@ function buildIslandBase(world: VoxelWorld) {
 
       put(world, x, 0, z, surface);
 
-      const depth = Math.max(1, Math.min(9, Math.ceil((radius - d) * 0.34)));
-      for (let layer = 1; layer <= depth; layer++) {
-        const under = layer <= 2 ? B.STONE : layer <= 5 ? B.DIRT : B.OBSIDIAN;
-        put(world, x, -layer, z, under);
-      }
+      // One stepped underside shell per column keeps the larger island affordable on mobile.
+      const shellY = d < 18 ? -5 : d < 36 ? -3 : -1;
+      const shellType = d < 18 ? B.OBSIDIAN : d < 36 ? B.STONE : B.DIRT;
+      put(world, x, shellY, z, shellType);
     }
   }
 }
