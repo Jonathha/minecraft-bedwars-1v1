@@ -199,7 +199,7 @@ export function buildLobbyWorld(scene: THREE.Scene, world: VoxelWorld) {
   buildPavilion(world, -29, -25);
   buildGarden(world, -31, 24);
   buildLookout(world, 34, -28);
-  buildGarden(world, 29, 31);
+  buildGarden(world, 25, 25);
   buildParkour(world);
   buildWayfinding(world);
 
