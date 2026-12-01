@@ -234,6 +234,7 @@ export function updateEngineFrame(engine: GameEngine, delta: number, time: numbe
     }
   }
 
+  engine.world.updateDistanceLod(engine.camera.position);
   engine.updateFullPerformance(delta);
   engine.renderer.render(engine.scene, engine.camera);
 }
