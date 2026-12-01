@@ -5,7 +5,6 @@ import {
   ChevronRight,
   Compass,
   Gamepad2,
-  Mail,
   RotateCcw,
   SlidersHorizontal,
   Swords,
@@ -16,6 +15,7 @@ import {
 import { GameEngine } from '../game/gameEngine';
 import type { RenderQuality } from '../game/graphics/textures';
 import { sounds } from '../game/audio/soundManager';
+import { MailboxButton } from './MailboxButton';
 
 interface MainMenuProps {
   engine: GameEngine | null;
@@ -518,28 +518,16 @@ export const MainMenu: React.FC<MainMenuProps> = ({
       </div>
 
       {onOpenMailbox && (
-        <button
-          id="btn-menu-mailbox"
-          type="button"
+        <MailboxButton
+          placement="menu"
+          unreadCount={mailboxUnreadCount}
+          analyzingCount={mailboxAnalyzingCount}
           onClick={() => {
             sounds.playClick();
             onOpenMailbox();
           }}
-          className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-20 pointer-events-auto min-h-[44px] px-3.5 py-2 rounded-lg bg-[#0d1424]/90 hover:bg-[#141f36] border border-white/15 text-slate-100 text-xs sm:text-sm font-semibold flex items-center gap-2 shadow-xl backdrop-blur-md cursor-pointer transition-colors"
-        >
-          <Mail className="w-4 h-4 text-amber-400 shrink-0" />
-          <span>Correio</span>
-          {mailboxUnreadCount > 0 ? (
-            <span className="px-1.5 py-0.5 rounded bg-red-600 text-white text-[11px] font-bold tabular-nums leading-none">
-              {mailboxUnreadCount}
-            </span>
-          ) : mailboxAnalyzingCount > 0 ? (
-            <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[11px] font-bold tabular-nums leading-none">
-              {mailboxAnalyzingCount}
-            </span>
-          ) : null}
-        </button>
-      )}
+        />
+      )}}
     </div>
   );
 };
