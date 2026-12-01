@@ -116,7 +116,7 @@ export const LobbyMailboxModal: React.FC<LobbyMailboxModalProps> = ({ items, onC
         aria-modal="true"
         aria-labelledby="mailbox-title"
         onClick={(event) => event.stopPropagation()}
-        className="w-full max-w-[860px] h-[ min(92dvh,760px)] sm:h-auto sm:max-h-[86vh] min-h-[min(560px,88dvh)] bg-[#f4f4f1] text-[#202522] rounded-t-[20px] sm:rounded-[18px] shadow-[0_28px_90px_rgba(0,0,0,0.38)] overflow-hidden flex flex-col"
+        className="w-full max-w-[860px] h-[92dvh] max-h-[760px] sm:h-auto sm:max-h-[86vh] min-h-[min(560px,88dvh)] bg-[#f4f4f1] text-[#202522] rounded-t-[20px] sm:rounded-[18px] shadow-[0_28px_90px_rgba(0,0,0,0.38)] overflow-hidden flex flex-col"
       >
         <header className="shrink-0 px-4 sm:px-6 pt-4 sm:pt-5 pb-4 border-b border-[#dfe2dc] bg-white">
           <div className="flex items-start justify-between gap-4">
