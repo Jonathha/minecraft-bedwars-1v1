@@ -84,9 +84,9 @@ export function checkHighJump(
   }
 
   // 2. Bloqueia subidas de altura acima do limite físico (altura > 1.72 blocos acima do solo do pulo)
-  if (heightInAir >= 1.74 && dY > 0.06) {
+  if (heightInAir >= 1.70 && dY > 0.06) {
     player.highJumpBuffer = (player.highJumpBuffer || 0) + (isLagSpike ? 0.6 : 1.0);
-    if (player.highJumpBuffer >= 1.6 || heightInAir >= 2.2) {
+    if (player.highJumpBuffer >= 1.0 || heightInAir >= 2.2) {
       player.highJumpBuffer = 0.8;
       player.lastIllegalFlySpot = { x: newPos.x, y: newPos.y, z: newPos.z, timestamp: now };
       return {
@@ -97,7 +97,7 @@ export function checkHighJump(
           'FLY',
           'High Jump / Impossible Jump Ascent',
           4.5,
-          `Pulo impossível: subiu ${heightInAir.toFixed(2)} blocos no ar sem apoio (limite físico=1.74m, groundY=${groundY.toFixed(2)})`,
+          `Pulo impossível: subiu ${heightInAir.toFixed(2)} blocos no ar sem apoio (limite físico=1.70m, groundY=${groundY.toFixed(2)})`,
           newPos,
           now,
           roomBlocks,
