@@ -23,6 +23,100 @@ export class VoxelWorld {
   public shadowsEnabled = true;
   public shadowsDirty = false;
 
+  private instancedBuildMode: 'arena' | 'lobby' | null = null;
+  private lastLodAnchor = new THREE.Vector3(Number.POSITIVE_INFINITY, 0, Number.POSITIVE_INFINITY);
+  private distantMaterialCache = new Map<string, THREE.Material | THREE.Material[]>();
+  private static readonly LOD_NEAR_DISTANCE = 38;
+  private static readonly LOD_UPDATE_DISTANCE = 8;
+
+  private createDistantMaterial(type: BlockType): THREE.Material | THREE.Material[] {
+    const key = `${this.qualityMode}:${type}`;
+    const cached = this.distantMaterialCache.get(key);
+    if (cached) return cached;
+
+    const source = getBlockMaterial(type, undefined, this.qualityMode);
+    const simplify = (material: THREE.Material): THREE.Material => {
+      const sourceMaterial = material as THREE.MeshStandardMaterial;
+      return new THREE.MeshLambertMaterial({
+        map: sourceMaterial.map || null,
+        color: sourceMaterial.color?.clone(),
+        alphaMap: sourceMaterial.alphaMap || null,
+        alphaTest: sourceMaterial.alphaTest,
+        transparent: sourceMaterial.transparent,
+        opacity: sourceMaterial.opacity,
+        side: sourceMaterial.side,
+        vertexColors: sourceMaterial.vertexColors,
+        depthWrite: sourceMaterial.depthWrite,
+      });
+    };
+    const distant = Array.isArray(source) ? source.map(simplify) : simplify(source);
+    this.distantMaterialCache.set(key, distant);
+    return distant;
+  }
+
+  private rebuildDistanceBatches(anchor: THREE.Vector3): void {
+    if (!this.instancedBuildMode) return;
+
+    const groups = new Map<string, { type: BlockType; distant: boolean; positions: { x: number; y: number; z: number }[] }>();
+    for (const [key, entry] of this.blocks) {
+      if (entry.mesh) continue;
+      if (this.instancedBuildMode === 'arena' &&
+          (this.playerPlaced.has(key) || entry.type === BlockType.BED_RED || entry.type === BlockType.BED_BLUE)) continue;
+
+      const parts = key.split(',');
+      if (parts.length !== 3) continue;
+      const x = Number(parts[0]);
+      const y = Number(parts[1]);
+      const z = Number(parts[2]);
+      if (!this.hasExposedFace(x, y, z)) continue;
+
+      const distant = Math.hypot(x - anchor.x, z - anchor.z) > VoxelWorld.LOD_NEAR_DISTANCE;
+      const groupKey = `${entry.type}:${distant ? 1 : 0}`;
+      let group = groups.get(groupKey);
+      if (!group) {
+        group = { type: entry.type, distant, positions: [] };
+        groups.set(groupKey, group);
+      }
+      group.positions.push({ x, y, z });
+    }
+
+    for (const mesh of this.instancedMeshes) this.blockMeshGroup.remove(mesh);
+    this.instancedMeshes = [];
+
+    const dummy = new THREE.Object3D();
+    for (const group of groups.values()) {
+      if (group.positions.length === 0) continue;
+      const isBed = group.type === BlockType.BED_RED || group.type === BlockType.BED_BLUE;
+      const material = group.distant ? this.createDistantMaterial(group.type) : getBlockMaterial(group.type, undefined, this.qualityMode);
+      const mesh = new THREE.InstancedMesh(isBed ? this.bedGeometry : this.boxGeometry, material, group.positions.length);
+      mesh.castShadow = this.shadowsEnabled && !group.distant;
+      mesh.receiveShadow = this.shadowsEnabled && !group.distant;
+      mesh.userData = { isWorldBlock: true, blockType: group.type, isDistantLod: group.distant };
+
+      for (let i = 0; i < group.positions.length; i++) {
+        const { x, y, z } = group.positions[i];
+        dummy.position.set(x, isBed ? y - 0.21875 : y, z);
+        dummy.updateMatrix();
+        mesh.setMatrixAt(i, dummy.matrix);
+      }
+
+      mesh.instanceMatrix.needsUpdate = true;
+      mesh.computeBoundingSphere();
+      this.blockMeshGroup.add(mesh);
+      this.instancedMeshes.push(mesh);
+    }
+
+    this.lastLodAnchor.set(anchor.x, 0, anchor.z);
+  }
+
+  public updateDistanceLod(position: THREE.Vector3): void {
+    if (!this.instancedBuildMode) return;
+    const dx = position.x - this.lastLodAnchor.x;
+    const dz = position.z - this.lastLodAnchor.z;
+    if (dx * dx + dz * dz < VoxelWorld.LOD_UPDATE_DISTANCE * VoxelWorld.LOD_UPDATE_DISTANCE) return;
+    this.rebuildDistanceBatches(position);
+  }
+
   constructor(scene: THREE.Scene) {
     this.scene = scene;
     this.scene.add(this.blockMeshGroup);
@@ -281,128 +375,13 @@ export class VoxelWorld {
    * Reduces arena draw calls from ~2500+ to ~10 while keeping all collision/raycast voxels intact.
    */
   public bakeStaticArenaMeshes(): void {
-    const blocksByType = new Map<BlockType, { x: number; y: number; z: number }[]>();
-
-    for (const [key, entry] of this.blocks.entries()) {
-      if (this.playerPlaced.has(key)) continue;
-      if (entry.type === BlockType.BED_RED || entry.type === BlockType.BED_BLUE) continue;
-
-      if (entry.mesh) {
-        this.blockMeshGroup.remove(entry.mesh);
-        entry.mesh = undefined;
-      }
-
-      const parts = key.split(',');
-      if (parts.length !== 3) continue;
-      const x = Number(parts[0]);
-      const y = Number(parts[1]);
-      const z = Number(parts[2]);
-
-      if (!this.hasExposedFace(x, y, z)) continue;
-
-      let list = blocksByType.get(entry.type);
-      if (!list) {
-        list = [];
-        blocksByType.set(entry.type, list);
-      }
-      list.push({ x, y, z });
-    }
-
-    for (const im of this.instancedMeshes) {
-      this.blockMeshGroup.remove(im);
-      im.dispose?.();
-    }
-    this.instancedMeshes = [];
-
-    const dummy = new THREE.Object3D();
-    for (const [type, positions] of blocksByType.entries()) {
-      if (positions.length === 0) continue;
-
-      const material = getBlockMaterial(type, undefined, this.qualityMode);
-      const instancedMesh = new THREE.InstancedMesh(this.boxGeometry, material, positions.length);
-      instancedMesh.castShadow = this.shadowsEnabled;
-      instancedMesh.receiveShadow = this.shadowsEnabled;
-      instancedMesh.userData = { isWorldBlock: true, blockType: type };
-
-      for (let i = 0; i < positions.length; i++) {
-        const { x, y, z } = positions[i];
-        dummy.position.set(x, y, z);
-        dummy.updateMatrix();
-        instancedMesh.setMatrixAt(i, dummy.matrix);
-      }
-
-      instancedMesh.instanceMatrix.needsUpdate = true;
-      instancedMesh.computeBoundingSphere();
-      this.blockMeshGroup.add(instancedMesh);
-      this.instancedMeshes.push(instancedMesh);
-    }
+    this.instancedBuildMode = 'arena';
+    this.rebuildDistanceBatches(new THREE.Vector3(0, 0, 0));
   }
 
-  /**
-   * Converts all individual lobby block meshes into GPU-accelerated THREE.InstancedMesh batches.
-   * Decreases draw calls from ~1500+ down to ~12 without altering physics or collision bounds.
-   */
   public bakeLobbyInstancedMeshes(): void {
-    const blocksByType = new Map<BlockType, { x: number; y: number; z: number }[]>();
-
-    for (const [key, entry] of this.blocks.entries()) {
-      const parts = key.split(',');
-      if (parts.length === 3) {
-        const x = Number(parts[0]);
-        const y = Number(parts[1]);
-        const z = Number(parts[2]);
-        if (!this.hasExposedFace(x, y, z)) continue;
-        let list = blocksByType.get(entry.type);
-        if (!list) {
-          list = [];
-          blocksByType.set(entry.type, list);
-        }
-        list.push({ x, y, z });
-      }
-    }
-
-    // Remove all individual meshes from the rendering scene group
-    while (this.blockMeshGroup.children.length > 0) {
-      this.blockMeshGroup.remove(this.blockMeshGroup.children[0]);
-    }
-
-    // Unset mesh references from block entries (retaining block type map for collision)
-    for (const entry of this.blocks.values()) {
-      entry.mesh = undefined;
-    }
-
-    // Dispose and reset any previous instanced meshes
-    for (const im of this.instancedMeshes) {
-      im.dispose?.();
-    }
-    this.instancedMeshes = [];
-
-    // Create 1 InstancedMesh per BlockType
-    const dummy = new THREE.Object3D();
-    for (const [type, positions] of blocksByType.entries()) {
-      if (positions.length === 0) continue;
-
-      const isBed = type === BlockType.BED_RED || type === BlockType.BED_BLUE;
-      const material = getBlockMaterial(type, undefined, this.qualityMode);
-      const geometry = isBed ? this.bedGeometry : this.boxGeometry;
-
-      const instancedMesh = new THREE.InstancedMesh(geometry, material, positions.length);
-      instancedMesh.castShadow = this.shadowsEnabled;
-      instancedMesh.receiveShadow = this.shadowsEnabled;
-      instancedMesh.userData = { isWorldBlock: true, blockType: type };
-
-      for (let i = 0; i < positions.length; i++) {
-        const { x, y, z } = positions[i];
-        dummy.position.set(x, isBed ? y - 0.21875 : y, z);
-        dummy.updateMatrix();
-        instancedMesh.setMatrixAt(i, dummy.matrix);
-      }
-
-      instancedMesh.instanceMatrix.needsUpdate = true;
-      instancedMesh.computeBoundingSphere();
-      this.blockMeshGroup.add(instancedMesh);
-      this.instancedMeshes.push(instancedMesh);
-    }
+    this.instancedBuildMode = 'lobby';
+    this.rebuildDistanceBatches(new THREE.Vector3(0, 0, 0));
   }
 
   public applyQualityMode(quality: RenderQuality, shadowsOn = quality === 'high'): void {
@@ -412,10 +391,13 @@ export class VoxelWorld {
     for (const im of this.instancedMeshes) {
       const blockType = im.userData.blockType as BlockType | undefined;
       if (blockType !== undefined) {
-        im.material = getBlockMaterial(blockType, undefined, quality);
+        im.material = im.userData.isDistantLod
+          ? this.createDistantMaterial(blockType)
+          : getBlockMaterial(blockType, undefined, quality);
       }
-      im.castShadow = shadowsOn;
-      im.receiveShadow = shadowsOn;
+      const receivesFullLighting = !im.userData.isDistantLod;
+      im.castShadow = shadowsOn && receivesFullLighting;
+      im.receiveShadow = shadowsOn && receivesFullLighting;
     }
 
     for (const entry of this.blocks.values()) {
@@ -435,6 +417,8 @@ export class VoxelWorld {
       im.dispose?.();
     }
     this.instancedMeshes = [];
+    this.instancedBuildMode = null;
+    this.lastLodAnchor.set(Number.POSITIVE_INFINITY, 0, Number.POSITIVE_INFINITY);
     this.blocks.clear();
     this.fakeGhostBlocks.clear();
     this.playerPlaced.clear();
