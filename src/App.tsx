@@ -175,10 +175,6 @@ export default function App() {
             if (engineRef.current) engineRef.current.selectedSlot = slot;
             setSelectedSlot(slot);
           }}
-          onPlay1v1={() => {
-            if (isMobile) requestGameFullscreen();
-            engineRef.current?.network.joinQueue('Jogador');
-          }}
           onOpenReport={() => {
             engineRef.current?.interaction.stopBreak();
             engineRef.current?.interaction.stopPlace();
