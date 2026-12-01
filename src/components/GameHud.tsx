@@ -82,8 +82,7 @@ export const GameHud: React.FC<GameHudProps> = ({
               </strong>
             </div>
           </div>
-        ) : null
-        )}
+        ) : null}
 
         <div className="flex items-center gap-1.5 sm:gap-2">
           {isMatch && (
