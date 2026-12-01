@@ -100,8 +100,8 @@ function buildPavilion(world: VoxelWorld, cx: number, cz: number) {
     put(world, cx - 4, 8, cz + z, B.WOOD);
     put(world, cx + 4, 8, cz + z, B.WOOD);
   }
-  fillDisc(world, cx, cz, 3, 1, B.WHITE_WOOL);
-  put(world, cx, 2, cz, B.GOLD_BLOCK);
+  fillDisc(world, cx, cz, 3, 0, B.WHITE_WOOL);
+  put(world, cx, 1, cz, B.GOLD_BLOCK);
   for (const dx of [-2, 2]) {
     for (const dz of [-2, 2]) put(world, cx + dx, 9, cz + dz, B.GLOWSTONE);
   }
@@ -143,6 +143,8 @@ function buildLookout(world: VoxelWorld, cx: number, cz: number) {
   fillDisc(world, cx, cz, 8, 0, B.BRICKS);
   fillDisc(world, cx, cz, 6, 2, B.WHITE_WOOL);
   fillDisc(world, cx, cz, 3, 2, B.STONE);
+  put(world, cx, 1, cz + 8, B.STONE);
+  put(world, cx, 2, cz + 7, B.STONE);
   for (let y = 2; y <= 12; y++) {
     for (const [dx, dz] of [[-5, -5], [5, -5], [-5, 5], [5, 5]] as const) {
       put(world, cx + dx, y, cz + dz, y % 3 === 0 ? B.STONE : B.BRICKS);
