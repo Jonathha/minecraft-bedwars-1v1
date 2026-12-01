@@ -376,11 +376,23 @@ export class VoxelWorld {
    */
   public bakeStaticArenaMeshes(): void {
     this.instancedBuildMode = 'arena';
+    for (const [key, entry] of this.blocks) {
+      if (this.playerPlaced.has(key) || entry.type === BlockType.BED_RED || entry.type === BlockType.BED_BLUE) continue;
+      if (entry.mesh) {
+        this.blockMeshGroup.remove(entry.mesh);
+        entry.mesh = undefined;
+      }
+    }
     this.rebuildDistanceBatches(new THREE.Vector3(0, 0, 0));
   }
 
   public bakeLobbyInstancedMeshes(): void {
     this.instancedBuildMode = 'lobby';
+    while (this.blockMeshGroup.children.length > 0) {
+      this.blockMeshGroup.remove(this.blockMeshGroup.children[0]);
+    }
+    for (const entry of this.blocks.values()) entry.mesh = undefined;
+    this.instancedMeshes = [];
     this.rebuildDistanceBatches(new THREE.Vector3(0, 0, 0));
   }
 
