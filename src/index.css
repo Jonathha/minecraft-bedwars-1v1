@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background-color: #09090b;
+}
+
+html:fullscreen,
+html:-webkit-full-screen,
+html:fullscreen body,
+html:-webkit-full-screen body,
+html:fullscreen #root,
+html:-webkit-full-screen #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+::backdrop {
+  background-color: #09090b;
+}
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes menuReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes panelFadeIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes mobileSwordCleave {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  16% {
+    transform: translate3d(1px, -2px, 0) rotate(-20deg);
+  }
+  38% {
+    transform: translate3d(-2px, 2px, 0) rotate(32deg);
+  }
+  65% {
+    transform: translate3d(0, 0, 0) rotate(-6deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+.animate-menu-reveal {
+  animation: menuReveal 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-panel-in {
+  animation: panelFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-sword-cleave {
+  transform-origin: 35% 75%;
+  animation: mobileSwordCleave 480ms cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-sword-cleave-once {
+  transform-origin: 35% 75%;
+  animation: mobileSwordCleave 340ms cubic-bezier(0.22, 1, 0.36, 1) 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-menu-reveal,
+  .animate-panel-in,
+  .animate-sword-cleave,
+  .animate-sword-cleave-once {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+input[type="range"].bw-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+
+input[type="range"].bw-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: #10b981;
+  border: 2px solid #ecfdf5;
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].bw-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #34d399;
+}
+
+input[type="range"].bw-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: #10b981;
+  border: 2px solid #ecfdf5;
+  cursor: pointer;
+}

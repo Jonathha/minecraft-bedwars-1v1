@@ -1,0 +1,884 @@
+[
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=50, airTicks=11, dY=0.00) | Pos: (0.10, 10.50, -10.24) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 29 | RTT: 211ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": -11
+    },
+    "playerPos": {
+      "x": 0.1,
+      "y": 10.5,
+      "z": -10.24
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 211,
+    "fps": 29,
+    "rttInfo": "Latência Data Center (us-east1): 211ms",
+    "condition": "VL: 20.0 | Flutuando/Voando para frente no ar (hoverTicks=50, airTicks=11, dY=0.00) | Pos: (0.10, 10.50, -10.24) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 29 | RTT: 211ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 20,
+      "ping": 211,
+      "fps": 29,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 211ms"
+    },
+    "id": "1796045733156_cwza1",
+    "timestamp": 1796045733156,
+    "timeStr": "10:35:33.156"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=39, airTicks=11, dY=0.00) | Pos: (0.02, 10.50, -4.66) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": -5
+    },
+    "playerPos": {
+      "x": 0.02,
+      "y": 10.5,
+      "z": -4.66
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 211,
+    "fps": 19,
+    "rttInfo": "Latência Data Center (us-east1): 211ms",
+    "condition": "VL: 16.0 | Flutuando/Voando para frente no ar (hoverTicks=39, airTicks=11, dY=0.00) | Pos: (0.02, 10.50, -4.66) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 16,
+      "ping": 211,
+      "fps": 19,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 211ms"
+    },
+    "id": "1796045733155_eaioc",
+    "timestamp": 1796045733155,
+    "timeStr": "10:35:33.155"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=28, airTicks=11, dY=0.00) | Pos: (0.33, 10.50, 1.15) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 29 | RTT: 211ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": 1
+    },
+    "playerPos": {
+      "x": 0.33,
+      "y": 10.5,
+      "z": 1.15
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 211,
+    "fps": 29,
+    "rttInfo": "Latência Data Center (us-east1): 211ms",
+    "condition": "VL: 12.0 | Flutuando/Voando para frente no ar (hoverTicks=28, airTicks=11, dY=0.00) | Pos: (0.33, 10.50, 1.15) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 29 | RTT: 211ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 12,
+      "ping": 211,
+      "fps": 29,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 211ms"
+    },
+    "id": "1796045733154_jl1xd",
+    "timestamp": 1796045733154,
+    "timeStr": "10:35:33.154"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=17, airTicks=11, dY=0.00) | Pos: (0.45, 10.50, 6.32) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": 6
+    },
+    "playerPos": {
+      "x": 0.45,
+      "y": 10.5,
+      "z": 6.32
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 211,
+    "fps": 19,
+    "rttInfo": "Latência Data Center (us-east1): 211ms",
+    "condition": "VL: 8.0 | Flutuando/Voando para frente no ar (hoverTicks=17, airTicks=11, dY=0.00) | Pos: (0.45, 10.50, 6.32) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 8,
+      "ping": 211,
+      "fps": 19,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 211ms"
+    },
+    "id": "1796045733153_5sgz4",
+    "timestamp": 1796045733153,
+    "timeStr": "10:35:33.153"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Mismatch / Prediction Deviation",
+    "reason": "Desvio Físico Vertical: 0.36m (Plataforma Inalcançável: false, Lag: false) | Pos: (-1.21, 10.50, 11.52) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.91m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "file": "server/anticheat/predictionAntiCheat.ts",
+    "error": "ERR_PREDICTION_MISMATCH",
+    "cause": "Trajetória predita pelo modelo autoritativo divergiu da coordenada enviada pelo cliente.",
+    "blockPos": {
+      "x": -2,
+      "y": 9,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -1.21,
+      "y": 10.5,
+      "z": 11.52
+    },
+    "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.91m horiz)",
+    "ping": 211,
+    "fps": 19,
+    "rttInfo": "Latência Data Center (us-east1): 211ms",
+    "condition": "VL: 4.0 | Desvio Físico Vertical: 0.36m (Plataforma Inalcançável: false, Lag: false) | Pos: (-1.21, 10.50, 11.52) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.91m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 211ms | FPS: 19 | RTT: 211ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Movement Mismatch / Prediction Deviation",
+      "vl": 4,
+      "ping": 211,
+      "fps": 19,
+      "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.91m horiz)",
+      "rttInfo": "Latência Data Center (us-east1): 211ms"
+    },
+    "id": "1796045733152_a23yt",
+    "timestamp": 1796045733152,
+    "timeStr": "10:35:33.152"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=21, airTicks=11, dY=-0.02) | Pos: (0.73, 10.50, 8.39) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 269ms | FPS: 20 | RTT: 269ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": 8
+    },
+    "playerPos": {
+      "x": 0.73,
+      "y": 10.5,
+      "z": 8.39
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 269,
+    "fps": 20,
+    "rttInfo": "Latência Data Center (us-east1): 269ms",
+    "condition": "VL: 20.0 | Flutuando/Voando para frente no ar (hoverTicks=21, airTicks=11, dY=-0.02) | Pos: (0.73, 10.50, 8.39) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 269ms | FPS: 20 | RTT: 269ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 20,
+      "ping": 269,
+      "fps": 20,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 269ms"
+    },
+    "id": "1796045709880_ycuc0",
+    "timestamp": 1796045709880,
+    "timeStr": "10:35:09.880"
+  },
+  {
+    "origin": "server",
+    "rule": "Auto-TP / Illegal Teleportation",
+    "reason": "Auto-TP / Teleporte Ilícito: Movimentou 12.4m em 0.20s (Horizontal: 12.4m, dY: 0.0m)",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ILLEGAL_MOVEMENT",
+    "cause": "Movimento rejeitado pelas regras de física do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 8
+    },
+    "playerPos": {
+      "x": -0.32,
+      "y": 10.5,
+      "z": 8.25
+    },
+    "ping": 284,
+    "fps": 25,
+    "rttInfo": "Latência Data Center (us-east1): 284ms",
+    "condition": "VL: 16.0 | Auto-TP / Teleporte Ilícito: Movimentou 12.4m em 0.20s (Horizontal: 12.4m, dY: 0.0m)",
+    "details": {
+      "category": "TELEPORT",
+      "rule": "Auto-TP / Illegal Teleportation",
+      "vl": 16,
+      "ping": 284,
+      "fps": 25,
+      "rttInfo": "Latência Data Center (us-east1): 284ms"
+    },
+    "id": "1796045709171_39fhf",
+    "timestamp": 1796045709171,
+    "timeStr": "10:35:09.171"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=11, airTicks=11, dY=0.00) | Pos: (-0.32, 10.50, 8.25) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 284ms | FPS: 23 | RTT: 284ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 8
+    },
+    "playerPos": {
+      "x": -0.32,
+      "y": 10.5,
+      "z": 8.25
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 284,
+    "fps": 23,
+    "rttInfo": "Latência Data Center (us-east1): 284ms",
+    "condition": "VL: 4.0 | Flutuando/Voando para frente no ar (hoverTicks=11, airTicks=11, dY=0.00) | Pos: (-0.32, 10.50, 8.25) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 284ms | FPS: 23 | RTT: 284ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 4,
+      "ping": 284,
+      "fps": 23,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 284ms"
+    },
+    "id": "1796045708710_dzvit",
+    "timestamp": 1796045708710,
+    "timeStr": "10:35:08.710"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Glide / Forward Air Boost",
+    "reason": "Impulso horizontal no ar sem apoio (dXZ=4.73, limit=1.15, dt=66ms, airTicks=4) | Pos: (-0.39, 10.50, 11.84) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.23m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 16 | RTT: 267ms (us-east1)",
+    "file": "server/anticheat/fallBoostChecker.ts",
+    "error": "ERR_AIR_GLIDE",
+    "cause": "Velocidade horizontal no ar acima da desaceleração permitida pelo atrito do ar.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.39,
+      "y": 10.5,
+      "z": 11.84
+    },
+    "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.23m horiz)",
+    "ping": 267,
+    "fps": 16,
+    "rttInfo": "Latência Data Center (us-east1): 267ms",
+    "condition": "VL: 21.0 | Impulso horizontal no ar sem apoio (dXZ=4.73, limit=1.15, dt=66ms, airTicks=4) | Pos: (-0.39, 10.50, 11.84) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.23m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 16 | RTT: 267ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Air Glide / Forward Air Boost",
+      "vl": 21,
+      "ping": 267,
+      "fps": 16,
+      "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.23m horiz)",
+      "rttInfo": "Latência Data Center (us-east1): 267ms"
+    },
+    "id": "1796045704950_dtr51",
+    "timestamp": 1796045704950,
+    "timeStr": "10:35:04.950"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=15, airTicks=11, dY=0.00) | Pos: (-0.18, 10.50, 8.35) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 17 | RTT: 267ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 8
+    },
+    "playerPos": {
+      "x": -0.18,
+      "y": 10.5,
+      "z": 8.35
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 267,
+    "fps": 17,
+    "rttInfo": "Latência Data Center (us-east1): 267ms",
+    "condition": "VL: 18.0 | Flutuando/Voando para frente no ar (hoverTicks=15, airTicks=11, dY=0.00) | Pos: (-0.18, 10.50, 8.35) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 17 | RTT: 267ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 18,
+      "ping": 267,
+      "fps": 17,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 267ms"
+    },
+    "id": "1796045704664_ezlc9",
+    "timestamp": 1796045704664,
+    "timeStr": "10:35:04.664"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Glide / Forward Air Boost",
+    "reason": "Impulso horizontal no ar sem apoio (dXZ=5.62, limit=1.54, dt=88ms, airTicks=2) | Pos: (-0.38, 10.50, 11.91) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.15m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 24 | RTT: 267ms (us-east1)",
+    "file": "server/anticheat/fallBoostChecker.ts",
+    "error": "ERR_AIR_GLIDE",
+    "cause": "Velocidade horizontal no ar acima da desaceleração permitida pelo atrito do ar.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.38,
+      "y": 10.5,
+      "z": 11.91
+    },
+    "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.15m horiz)",
+    "ping": 267,
+    "fps": 24,
+    "rttInfo": "Latência Data Center (us-east1): 267ms",
+    "condition": "VL: 14.0 | Impulso horizontal no ar sem apoio (dXZ=5.62, limit=1.54, dt=88ms, airTicks=2) | Pos: (-0.38, 10.50, 11.91) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.15m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 267ms | FPS: 24 | RTT: 267ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Air Glide / Forward Air Boost",
+      "vl": 14,
+      "ping": 267,
+      "fps": 24,
+      "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.15m horiz)",
+      "rttInfo": "Latência Data Center (us-east1): 267ms"
+    },
+    "id": "1796045703568_orh7u",
+    "timestamp": 1796045703568,
+    "timeStr": "10:35:03.568"
+  },
+  {
+    "origin": "server",
+    "rule": "Float / Forward Mid-Air Fly",
+    "reason": "Flutuando/Voando para frente no ar (hoverTicks=5, airTicks=11, dY=-0.28) | Pos: (-0.28, 11.16, 7.23) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 266ms | FPS: 16 | RTT: 266ms (us-east1)",
+    "file": "server/anticheat/hoverFlyChecker.ts",
+    "error": "ERR_FORWARD_FLY_FLOAT",
+    "cause": "Jogador se manteve flutuando ou se deslocando no ar sem perder altitude por gravidade.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 7
+    },
+    "playerPos": {
+      "x": -0.28,
+      "y": 11.16,
+      "z": 7.23
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 266,
+    "fps": 16,
+    "rttInfo": "Latência Data Center (us-east1): 266ms",
+    "condition": "VL: 11.0 | Flutuando/Voando para frente no ar (hoverTicks=5, airTicks=11, dY=-0.28) | Pos: (-0.28, 11.16, 7.23) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 266ms | FPS: 16 | RTT: 266ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Float / Forward Mid-Air Fly",
+      "vl": 11,
+      "ping": 266,
+      "fps": 16,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 266ms"
+    },
+    "id": "1796045703297_5284p",
+    "timestamp": 1796045703297,
+    "timeStr": "10:35:03.297"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Glide / Forward Air Boost",
+    "reason": "Impulso horizontal no ar sem apoio (dXZ=3.23, limit=0.93, dt=53ms, airTicks=2) | Pos: (-0.34, 10.50, 11.56) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.48m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 266ms | FPS: 18 | RTT: 266ms (us-east1)",
+    "file": "server/anticheat/fallBoostChecker.ts",
+    "error": "ERR_AIR_GLIDE",
+    "cause": "Velocidade horizontal no ar acima da desaceleração permitida pelo atrito do ar.",
+    "blockPos": {
+      "x": -1,
+      "y": 9,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.34,
+      "y": 10.5,
+      "z": 11.56
+    },
+    "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.48m horiz)",
+    "ping": 266,
+    "fps": 18,
+    "rttInfo": "Latência Data Center (us-east1): 266ms",
+    "condition": "VL: 7.0 | Impulso horizontal no ar sem apoio (dXZ=3.23, limit=0.93, dt=53ms, airTicks=2) | Pos: (-0.34, 10.50, 11.56) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.48m horiz) | Chão(Cli/Srv): SIM/NÃO | Ping: 266ms | FPS: 18 | RTT: 266ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Air Glide / Forward Air Boost",
+      "vl": 7,
+      "ping": 266,
+      "fps": 18,
+      "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 9, 13) a 0.10m abaixo (1.48m horiz)",
+      "rttInfo": "Latência Data Center (us-east1): 266ms"
+    },
+    "id": "1796045702245_mxegh",
+    "timestamp": 1796045702245,
+    "timeStr": "10:35:02.245"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Mismatch / Prediction Deviation",
+    "reason": "Desvio Físico Vertical: 0.54m (Plataforma Inalcançável: false, Lag: false) | Pos: (-0.19, 11.90, 9.47) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 266ms | FPS: 19 | RTT: 266ms (us-east1)",
+    "file": "server/anticheat/predictionAntiCheat.ts",
+    "error": "ERR_PREDICTION_MISMATCH",
+    "cause": "Trajetória predita pelo modelo autoritativo divergiu da coordenada enviada pelo cliente.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 9
+    },
+    "playerPos": {
+      "x": -0.19,
+      "y": 11.9,
+      "z": 9.47
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 266,
+    "fps": 19,
+    "rttInfo": "Latência Data Center (us-east1): 266ms",
+    "condition": "VL: 4.0 | Desvio Físico Vertical: 0.54m (Plataforma Inalcançável: false, Lag: false) | Pos: (-0.19, 11.90, 9.47) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 266ms | FPS: 19 | RTT: 266ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Movement Mismatch / Prediction Deviation",
+      "vl": 4,
+      "ping": 266,
+      "fps": 19,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 266ms"
+    },
+    "id": "1796045702010_darj3",
+    "timestamp": 1796045702010,
+    "timeStr": "10:35:02.010"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 5
+    },
+    "playerPos": {
+      "x": 0.11,
+      "y": 11.17,
+      "z": 21.56
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045692618_gl7fd",
+    "timestamp": 1796045692618,
+    "timeStr": "10:34:52.618"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 6
+    },
+    "playerPos": {
+      "x": -0.19,
+      "y": 11.83,
+      "z": 5.45
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045692420_p2rct",
+    "timestamp": 1796045692420,
+    "timeStr": "10:34:52.420"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 10
+    },
+    "playerPos": {
+      "x": -0.92,
+      "y": 13.3,
+      "z": 9.06
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045691812_4u513",
+    "timestamp": 1796045691812,
+    "timeStr": "10:34:51.812"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.45,
+      "y": 13.07,
+      "z": 9.77
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045691666_yzwcs",
+    "timestamp": 1796045691666,
+    "timeStr": "10:34:51.666"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 12
+    },
+    "playerPos": {
+      "x": -0.21,
+      "y": 12.83,
+      "z": 10.08
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045691612_tqm5u",
+    "timestamp": 1796045691612,
+    "timeStr": "10:34:51.612"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 10
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 11.66,
+      "z": 11.42
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045691391_k1t0x",
+    "timestamp": 1796045691391,
+    "timeStr": "10:34:51.391"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.69,
+      "z": 12.16
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045691254_kz61l",
+    "timestamp": 1796045691254,
+    "timeStr": "10:34:51.254"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Glide / Forward Air Boost",
+    "reason": "Impulso horizontal no ar sem apoio (dXZ=4.10, limit=1.33, dt=76ms, airTicks=3) | Pos: (-0.13, 11.83, 11.88) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 10, 13) a 0.43m abaixo (1.13m horiz) | Chão(Cli/Srv): NÃO/NÃO | Ping: 260ms | FPS: 36 | RTT: 260ms (us-east1)",
+    "file": "server/anticheat/fallBoostChecker.ts",
+    "error": "ERR_AIR_GLIDE",
+    "cause": "Velocidade horizontal no ar acima da desaceleração permitida pelo atrito do ar.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.83,
+      "z": 11.88
+    },
+    "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 10, 13) a 0.43m abaixo (1.13m horiz)",
+    "ping": 260,
+    "fps": 36,
+    "rttInfo": "Latência Data Center (us-east1): 260ms",
+    "condition": "VL: 12.0 | Impulso horizontal no ar sem apoio (dXZ=4.10, limit=1.33, dt=76ms, airTicks=3) | Pos: (-0.13, 11.83, 11.88) | Apoio: Sem apoio direto (No Ar). Bloco mais próximo em (0, 10, 13) a 0.43m abaixo (1.13m horiz) | Chão(Cli/Srv): NÃO/NÃO | Ping: 260ms | FPS: 36 | RTT: 260ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Air Glide / Forward Air Boost",
+      "vl": 12,
+      "ping": 260,
+      "fps": 36,
+      "blockSupport": "Sem apoio direto (No Ar). Bloco mais próximo em (0, 10, 13) a 0.43m abaixo (1.13m horiz)",
+      "rttInfo": "Latência Data Center (us-east1): 260ms"
+    },
+    "id": "1796045691217_echb9",
+    "timestamp": 1796045691217,
+    "timeStr": "10:34:51.217"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Place / Ghost Block Scaffold",
+    "reason": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 13, 7) sem bloco adjacente no servidor",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SCAFFOLD_AIR_PLACE",
+    "cause": "O bloco está sendo colocado no ar ou sobre uma superfície não existente no servidor.",
+    "blockPos": {
+      "x": 0,
+      "y": 13,
+      "z": 7
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.55,
+      "z": 11.2
+    },
+    "condition": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 13, 7) sem bloco adjacente no servidor",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 3,
+      "details": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 13, 7) sem bloco adjacente no servidor",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SCAFFOLD_AIR_PLACE",
+      "cause": "O bloco está sendo colocado no ar ou sobre uma superfície não existente no servidor."
+    },
+    "id": "1796045691121_o8lx6",
+    "timestamp": 1796045691121,
+    "timeStr": "10:34:51.121"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Place / Ghost Block Scaffold",
+    "reason": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 13, 7) sem bloco adjacente no servidor",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SCAFFOLD_AIR_PLACE",
+    "cause": "O bloco está sendo colocado no ar ou sobre uma superfície não existente no servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.6,
+      "z": 11.29
+    },
+    "ping": 260,
+    "fps": 37,
+    "rttInfo": "Latência Data Center (us-east1): 260ms",
+    "condition": "VL: 9.0 | Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 13, 7) sem bloco adjacente no servidor",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "Air Place / Ghost Block Scaffold",
+      "vl": 9,
+      "ping": 260,
+      "fps": 37,
+      "rttInfo": "Latência Data Center (us-east1): 260ms"
+    },
+    "id": "1796045691095_qojg2",
+    "timestamp": 1796045691095,
+    "timeStr": "10:34:51.095"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 12, 7) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 12,
+      "z": 7
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.78,
+      "z": 11.69
+    },
+    "condition": "Colocou bloco em (0, 12, 7) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 2,
+      "details": "Colocou bloco em (0, 12, 7) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1796045691022_mqkpr",
+    "timestamp": 1796045691022,
+    "timeStr": "10:34:51.022"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 12, 7) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 11
+    },
+    "playerPos": {
+      "x": -0.13,
+      "y": 11.83,
+      "z": 11.88
+    },
+    "ping": 260,
+    "fps": 45,
+    "rttInfo": "Latência Data Center (us-east1): 260ms",
+    "condition": "VL: 6.0 | Colocou bloco em (0, 12, 7) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "Scaffold / No-Look Placement",
+      "vl": 6,
+      "ping": 260,
+      "fps": 45,
+      "rttInfo": "Latência Data Center (us-east1): 260ms"
+    },
+    "id": "1796045690992_sxxss",
+    "timestamp": 1796045690992,
+    "timeStr": "10:34:50.992"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Mismatch / Prediction Deviation",
+    "reason": "Desvio Físico Vertical: 1.19m (Plataforma Inalcançável: false, Lag: false) | Pos: (-0.12, 11.87, 7.77) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 260ms | FPS: 45 | RTT: 260ms (us-east1)",
+    "file": "server/anticheat/predictionAntiCheat.ts",
+    "error": "ERR_PREDICTION_MISMATCH",
+    "cause": "Trajetória predita pelo modelo autoritativo divergiu da coordenada enviada pelo cliente.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": 7
+    },
+    "playerPos": {
+      "x": -0.12,
+      "y": 11.87,
+      "z": 7.77
+    },
+    "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+    "ping": 260,
+    "fps": 45,
+    "rttInfo": "Latência Data Center (us-east1): 260ms",
+    "condition": "VL: 4.0 | Desvio Físico Vertical: 1.19m (Plataforma Inalcançável: false, Lag: false) | Pos: (-0.12, 11.87, 7.77) | Apoio: No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m) | Chão(Cli/Srv): NÃO/NÃO | Ping: 260ms | FPS: 45 | RTT: 260ms (us-east1)",
+    "details": {
+      "category": "FLY",
+      "rule": "Movement Mismatch / Prediction Deviation",
+      "vl": 4,
+      "ping": 260,
+      "fps": 45,
+      "blockSupport": "No ar livre / Void (Nenhum bloco sólido encontrado em raio de 5m)",
+      "rttInfo": "Latência Data Center (us-east1): 260ms"
+    },
+    "id": "1796045690981_rq25e",
+    "timestamp": 1796045690981,
+    "timeStr": "10:34:50.981"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 7
+    },
+    "playerPos": {
+      "x": -0.12,
+      "y": 12.02,
+      "z": 7.78
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045690828_xwgmv",
+    "timestamp": 1796045690828,
+    "timeStr": "10:34:50.828"
+  },
+  {
+    "origin": "server",
+    "rule": "Placement Rejected",
+    "reason": "Placement rejected by server anti-cheat",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_PLACEMENT_REJECT",
+    "cause": "Servidor rejeitou a colocação do bloco.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": 8
+    },
+    "playerPos": {
+      "x": -0.12,
+      "y": 10.92,
+      "z": 8.82
+    },
+    "condition": "Placement rejected by server anti-cheat",
+    "id": "1796045690520_6ta7j",
+    "timestamp": 1796045690520,
+    "timeStr": "10:34:50.520"
+  }
+]
