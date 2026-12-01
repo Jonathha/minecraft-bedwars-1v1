@@ -64,22 +64,17 @@ export function findBridgePlacement(
             };
           }
 
-          const relX = hit.point.x - hit.blockPos.x;
-          const relZ = hit.point.z - hit.blockPos.z;
           const offX = playerPos ? playerPos.x - hit.blockPos.x : 0;
           const offZ = playerPos ? playerPos.z - hit.blockPos.z : 0;
           const camDir = raycaster.ray.direction;
 
           const candidates: Array<{ nx: number; nz: number; score: number }> = [];
 
-          if (Math.abs(relX) > 0.05) candidates.push({ nx: Math.sign(relX) || 1, nz: 0, score: Math.abs(relX) + 1.0 });
-          if (Math.abs(relZ) > 0.05) candidates.push({ nx: 0, nz: Math.sign(relZ) || 1, score: Math.abs(relZ) + 1.0 });
-
           if (Math.abs(offX) > 0.15) candidates.push({ nx: Math.sign(offX) || 1, nz: 0, score: Math.abs(offX) + 0.8 });
           if (Math.abs(offZ) > 0.15) candidates.push({ nx: 0, nz: Math.sign(offZ) || 1, score: Math.abs(offZ) + 0.8 });
 
-          if (Math.abs(camDir.x) > 0.05) candidates.push({ nx: Math.sign(camDir.x) || 1, nz: 0, score: Math.abs(camDir.x) });
-          if (Math.abs(camDir.z) > 0.05) candidates.push({ nx: 0, nz: Math.sign(camDir.z) || 1, score: Math.abs(camDir.z) });
+          if (Math.abs(camDir.x) > 0.05) candidates.push({ nx: Math.sign(camDir.x) || 1, nz: 0, score: Math.abs(camDir.x) + 2.0 });
+          if (Math.abs(camDir.z) > 0.05) candidates.push({ nx: 0, nz: Math.sign(camDir.z) || 1, score: Math.abs(camDir.z) + 2.0 });
 
           candidates.sort((a, b) => b.score - a.score);
 
