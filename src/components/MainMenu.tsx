@@ -527,7 +527,7 @@ export const MainMenu: React.FC<MainMenuProps> = ({
             onOpenMailbox();
           }}
         />
-      )}}
+      )}
     </div>
   );
 };
