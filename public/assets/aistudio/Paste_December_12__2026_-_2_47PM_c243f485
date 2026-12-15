@@ -1,0 +1,1595 @@
+[
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": -24
+    },
+    "playerPos": {
+      "x": -0.26,
+      "y": 11.82,
+      "z": -23.97
+    },
+    "condition": "VL: 18.0 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 18
+    },
+    "id": "1797097605984_y7af0",
+    "timestamp": 1797097605984,
+    "timeStr": "14:46:45.984"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 10,
+      "z": -24
+    },
+    "playerPos": {
+      "x": -0.26,
+      "y": 11.66,
+      "z": -23.93
+    },
+    "condition": "VL: 13.5 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 13.5
+    },
+    "id": "1797097604111_2s5bz",
+    "timestamp": 1797097604111,
+    "timeStr": "14:46:44.111"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 0,
+      "y": 10,
+      "z": -25
+    },
+    "playerPos": {
+      "x": 0.31,
+      "y": 11.74,
+      "z": -24.34
+    },
+    "condition": "VL: 9.0 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 9
+    },
+    "id": "1797097601550_p4hu5",
+    "timestamp": 1797097601550,
+    "timeStr": "14:46:41.550"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -2,
+      "y": 10,
+      "z": -24
+    },
+    "playerPos": {
+      "x": -1.04,
+      "y": 11.9,
+      "z": -23.55
+    },
+    "condition": "VL: 4.5 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 4.5
+    },
+    "id": "1797097598367_xrxgr",
+    "timestamp": 1797097598367,
+    "timeStr": "14:46:38.367"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (5, 34, -6) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 5,
+      "y": 34,
+      "z": -6
+    },
+    "playerPos": {
+      "x": 5.78,
+      "y": 34.13,
+      "z": -6.08
+    },
+    "condition": "Colocou bloco em (5, 34, -6) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (5, 34, -6) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097579855_bnc26",
+    "timestamp": 1797097579855,
+    "timeStr": "14:46:19.855"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 5,
+      "y": 33,
+      "z": -7
+    },
+    "playerPos": {
+      "x": 5.78,
+      "y": 34.2,
+      "z": -6.08
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097579835_xsc62",
+    "timestamp": 1797097579835,
+    "timeStr": "14:46:19.835"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (6, 34, -6) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 6,
+      "y": 34,
+      "z": -6
+    },
+    "playerPos": {
+      "x": 6.07,
+      "y": 34.5,
+      "z": -6.08
+    },
+    "condition": "Colocou bloco em (6, 34, -6) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (6, 34, -6) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097579687_kl9ip",
+    "timestamp": 1797097579687,
+    "timeStr": "14:46:19.687"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 6,
+      "y": 33,
+      "z": -7
+    },
+    "playerPos": {
+      "x": 6.19,
+      "y": 34.5,
+      "z": -6.08
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097579665_d5on2",
+    "timestamp": 1797097579665,
+    "timeStr": "14:46:19.665"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (7, 34, -6) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 7,
+      "y": 34,
+      "z": -6
+    },
+    "playerPos": {
+      "x": 6.82,
+      "y": 34.5,
+      "z": -6.1
+    },
+    "condition": "Colocou bloco em (7, 34, -6) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (7, 34, -6) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097579567_3ln27",
+    "timestamp": 1797097579567,
+    "timeStr": "14:46:19.567"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 7,
+      "y": 33,
+      "z": -7
+    },
+    "playerPos": {
+      "x": 7.06,
+      "y": 34.5,
+      "z": -6.1
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097579525_4sq1y",
+    "timestamp": 1797097579525,
+    "timeStr": "14:46:19.525"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (-2, 32, -12) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": -2,
+      "y": 32,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -3.28,
+      "y": 34.5,
+      "z": -12.04
+    },
+    "condition": "Colocou bloco em (-2, 32, -12) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (-2, 32, -12) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097542555_rfmcm",
+    "timestamp": 1797097542555,
+    "timeStr": "14:45:42.555"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -4,
+      "y": 33,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -3.28,
+      "y": 34.5,
+      "z": -12.04
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097542549_viyg8",
+    "timestamp": 1797097542549,
+    "timeStr": "14:45:42.549"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (-6, 34, -9) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": -6,
+      "y": 34,
+      "z": -9
+    },
+    "playerPos": {
+      "x": -4.51,
+      "y": 34.5,
+      "z": -9.06
+    },
+    "condition": "Colocou bloco em (-6, 34, -9) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (-6, 34, -9) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097531172_7a6wo",
+    "timestamp": 1797097531172,
+    "timeStr": "14:45:31.172"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -5,
+      "y": 33,
+      "z": -10
+    },
+    "playerPos": {
+      "x": -4.51,
+      "y": 34.5,
+      "z": -9.06
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097531171_o8mhq",
+    "timestamp": 1797097531171,
+    "timeStr": "14:45:31.171"
+  },
+  {
+    "origin": "server",
+    "rule": "SPEED",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -5,
+      "y": 9,
+      "z": -16
+    },
+    "playerPos": {
+      "x": -4.06,
+      "y": 10.5,
+      "z": -15.73
+    },
+    "condition": "VL: 2.5 | ",
+    "details": {
+      "category": "SPEED",
+      "rule": "SPEED",
+      "vl": 2.5
+    },
+    "id": "1797097455349_cf9ro",
+    "timestamp": 1797097455349,
+    "timeStr": "14:44:15.349"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 43,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 28,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291079_1cj5v",
+    "timestamp": 1797097291079,
+    "timeStr": "14:41:31.079"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 43,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 28,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291078_xn9jg",
+    "timestamp": 1797097291078,
+    "timeStr": "14:41:31.078"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 42,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 27.97,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291063_at32v",
+    "timestamp": 1797097291063,
+    "timeStr": "14:41:31.063"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 42,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 27.97,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291058_jo2j5",
+    "timestamp": 1797097291058,
+    "timeStr": "14:41:31.058"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 41,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 27.97,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291058_ps4kd",
+    "timestamp": 1797097291058,
+    "timeStr": "14:41:31.058"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 40,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 27.92,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097291048_1sfzf",
+    "timestamp": 1797097291048,
+    "timeStr": "14:41:31.048"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 40,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 27.7,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290979_j5a22",
+    "timestamp": 1797097290979,
+    "timeStr": "14:41:30.979"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 39,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.73,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290810_hnb2g",
+    "timestamp": 1797097290810,
+    "timeStr": "14:41:30.810"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 38,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.73,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290809_uqbrr",
+    "timestamp": 1797097290809,
+    "timeStr": "14:41:30.809"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 38,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.73,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290809_oizrg",
+    "timestamp": 1797097290809,
+    "timeStr": "14:41:30.809"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 37,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.5,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290776_1w9sg",
+    "timestamp": 1797097290776,
+    "timeStr": "14:41:30.776"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 37,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.5,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290770_31uy9",
+    "timestamp": 1797097290770,
+    "timeStr": "14:41:30.770"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 36,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 26.83,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290769_0bto2",
+    "timestamp": 1797097290769,
+    "timeStr": "14:41:30.769"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 35,
+      "z": -12
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 33.54,
+      "z": -12.45
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097290767_auk80",
+    "timestamp": 1797097290767,
+    "timeStr": "14:41:30.767"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 34,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 35.1,
+      "z": -12.45
+    },
+    "condition": "VL: 10.0 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 10
+    },
+    "id": "1797097290764_eov9i",
+    "timestamp": 1797097290764,
+    "timeStr": "14:41:30.764"
+  },
+  {
+    "origin": "server",
+    "rule": "FAKE_LAG",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 33,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 34.58,
+      "z": -12.45
+    },
+    "condition": "VL: 6.0 | ",
+    "details": {
+      "category": "FAKE_LAG",
+      "rule": "FAKE_LAG",
+      "vl": 6
+    },
+    "id": "1797097290513_7fb7g",
+    "timestamp": 1797097290513,
+    "timeStr": "14:41:30.513"
+  },
+  {
+    "origin": "server",
+    "rule": "Air Place / Ghost Block Scaffold",
+    "reason": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 34, -11) sem bloco adjacente no servidor",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SCAFFOLD_AIR_PLACE",
+    "cause": "O bloco está sendo colocado no ar ou sobre uma superfície não existente no servidor.",
+    "blockPos": {
+      "x": 0,
+      "y": 34,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 35,
+      "z": -12.45
+    },
+    "condition": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 34, -11) sem bloco adjacente no servidor",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Tentativa de colocar bloco no ar ou sobre bloco falso em (0, 34, -11) sem bloco adjacente no servidor",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SCAFFOLD_AIR_PLACE",
+      "cause": "O bloco está sendo colocado no ar ou sobre uma superfície não existente no servidor."
+    },
+    "id": "1797097290513_mw1sa",
+    "timestamp": 1797097290513,
+    "timeStr": "14:41:30.513"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 34,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 35,
+      "z": -12.45
+    },
+    "condition": "VL: 3.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 3
+    },
+    "id": "1797097290512_0i0ca",
+    "timestamp": 1797097290512,
+    "timeStr": "14:41:30.512"
+  },
+  {
+    "origin": "server",
+    "rule": "FAKE_LAG",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 34,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 35,
+      "z": -12.45
+    },
+    "condition": "VL: 3.0 | ",
+    "details": {
+      "category": "FAKE_LAG",
+      "rule": "FAKE_LAG",
+      "vl": 3
+    },
+    "id": "1797097290511_wa7k5",
+    "timestamp": 1797097290511,
+    "timeStr": "14:41:30.511"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 32, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 32,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 43.65,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 32, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 32, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097290344_0aunn",
+    "timestamp": 1797097290344,
+    "timeStr": "14:41:30.344"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 42,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 43.65,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097290343_phnsx",
+    "timestamp": 1797097290343,
+    "timeStr": "14:41:30.343"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 29, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 29,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 44.06,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 29, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 29, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097290128_lzqi4",
+    "timestamp": 1797097290128,
+    "timeStr": "14:41:30.128"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 43,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 44.06,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097290127_dpxpi",
+    "timestamp": 1797097290127,
+    "timeStr": "14:41:30.127"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 27, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 27,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 42.89,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 27, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 27, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097289760_czhs8",
+    "timestamp": 1797097289760,
+    "timeStr": "14:41:29.760"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 41,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 42.89,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097289759_4e1dz",
+    "timestamp": 1797097289759,
+    "timeStr": "14:41:29.759"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 23, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 23,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 24.89,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 23, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 23, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097278225_ft1ii",
+    "timestamp": 1797097278225,
+    "timeStr": "14:41:18.225"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 23,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 24.89,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097278225_0n808",
+    "timestamp": 1797097278225,
+    "timeStr": "14:41:18.225"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 19, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 19,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 20.99,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 19, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 19, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097275812_6rkr8",
+    "timestamp": 1797097275812,
+    "timeStr": "14:41:15.812"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 19,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 20.99,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097275810_sye2g",
+    "timestamp": 1797097275810,
+    "timeStr": "14:41:15.810"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 17, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 17,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 18.89,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 17, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 17, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097274527_rugwg",
+    "timestamp": 1797097274527,
+    "timeStr": "14:41:14.527"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 17,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 18.89,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097274525_jjefk",
+    "timestamp": 1797097274525,
+    "timeStr": "14:41:14.525"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 15, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 15,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 16.55,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 15, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 15, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097273213_n7zfc",
+    "timestamp": 1797097273213,
+    "timeStr": "14:41:13.213"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 15,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 16.55,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097273211_c4om3",
+    "timestamp": 1797097273211,
+    "timeStr": "14:41:13.211"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 14, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 14,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 16,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 14, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 14, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097271977_hf82z",
+    "timestamp": 1797097271977,
+    "timeStr": "14:41:11.977"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 15,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 16,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097271976_gbmr5",
+    "timestamp": 1797097271976,
+    "timeStr": "14:41:11.976"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 12, -11) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 12,
+      "z": -11
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 13.83,
+      "z": -12.45
+    },
+    "condition": "Colocou bloco em (0, 12, -11) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 12, -11) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097270680_57z18",
+    "timestamp": 1797097270680,
+    "timeStr": "14:41:10.680"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 12,
+      "z": -13
+    },
+    "playerPos": {
+      "x": -0.14,
+      "y": 13.83,
+      "z": -12.45
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097270677_yayxc",
+    "timestamp": 1797097270677,
+    "timeStr": "14:41:10.677"
+  },
+  {
+    "origin": "server",
+    "rule": "Movement Setback Active",
+    "reason": "Aguarde sincronização de posição do servidor",
+    "file": "server/wsBlockPlaceHandler.ts",
+    "error": "ERR_SETBACK_LOCK",
+    "cause": "Colocação de blocos é bloqueada enquanto o servidor corrige a posição do jogador.",
+    "blockPos": {
+      "x": 0,
+      "y": 11,
+      "z": -8
+    },
+    "playerPos": {
+      "x": 0.02,
+      "y": 11.1,
+      "z": -5.34
+    },
+    "condition": "Aguarde sincronização de posição do servidor",
+    "id": "1797097249760_u4v2i",
+    "timestamp": 1797097249760,
+    "timeStr": "14:40:49.760"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 0,
+      "y": 10,
+      "z": -6
+    },
+    "playerPos": {
+      "x": 0.02,
+      "y": 11.8,
+      "z": -5.27
+    },
+    "condition": "VL: 4.5 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 4.5
+    },
+    "id": "1797097249630_1i74i",
+    "timestamp": 1797097249630,
+    "timeStr": "14:40:49.630"
+  },
+  {
+    "origin": "server",
+    "rule": "Scaffold / No-Look Placement",
+    "reason": "Colocou bloco em (0, 10, 9) sem estar mirando nele",
+    "file": "server/anticheat/placementDetector.ts",
+    "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+    "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado.",
+    "blockPos": {
+      "x": 0,
+      "y": 10,
+      "z": 9
+    },
+    "playerPos": {
+      "x": 0.06,
+      "y": 10.5,
+      "z": 7.85
+    },
+    "condition": "Colocou bloco em (0, 10, 9) sem estar mirando nele",
+    "details": {
+      "category": "PLACEMENT",
+      "weight": 1,
+      "details": "Colocou bloco em (0, 10, 9) sem estar mirando nele",
+      "file": "server/anticheat/placementDetector.ts",
+      "error": "ERR_SERVER_SCAFFOLD_NOLOOK",
+      "cause": "A mira conhecida pelo servidor não aponta para o local do bloco colocado."
+    },
+    "id": "1797097217445_ot7wc",
+    "timestamp": 1797097217445,
+    "timeStr": "14:40:17.445"
+  },
+  {
+    "origin": "server",
+    "rule": "PLACEMENT",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": 0,
+      "y": 9,
+      "z": 7
+    },
+    "playerPos": {
+      "x": 0.06,
+      "y": 10.5,
+      "z": 7.83
+    },
+    "condition": "VL: 0.0 | ",
+    "details": {
+      "category": "PLACEMENT",
+      "rule": "PLACEMENT",
+      "vl": 0
+    },
+    "id": "1797097217433_7cjko",
+    "timestamp": 1797097217433,
+    "timeStr": "14:40:17.433"
+  },
+  {
+    "origin": "server",
+    "rule": "SPEED",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": -1,
+      "z": 3
+    },
+    "playerPos": {
+      "x": -0.76,
+      "y": 0.28,
+      "z": 3.9
+    },
+    "condition": "VL: 16.0 | ",
+    "details": {
+      "category": "SPEED",
+      "rule": "SPEED",
+      "vl": 16
+    },
+    "id": "1797097145469_h7qgi",
+    "timestamp": 1797097145469,
+    "timeStr": "14:39:05.469"
+  },
+  {
+    "origin": "server",
+    "rule": "SPEED",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": -1,
+      "z": 3
+    },
+    "playerPos": {
+      "x": -0.76,
+      "y": 0.28,
+      "z": 3.9
+    },
+    "condition": "VL: 12.0 | ",
+    "details": {
+      "category": "SPEED",
+      "rule": "SPEED",
+      "vl": 12
+    },
+    "id": "1797097144666_gvz3p",
+    "timestamp": 1797097144666,
+    "timeStr": "14:39:04.666"
+  },
+  {
+    "origin": "server",
+    "rule": "SPEED",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": -1,
+      "z": 3
+    },
+    "playerPos": {
+      "x": -0.76,
+      "y": 0.28,
+      "z": 3.9
+    },
+    "condition": "VL: 8.0 | ",
+    "details": {
+      "category": "SPEED",
+      "rule": "SPEED",
+      "vl": 8
+    },
+    "id": "1797097143901_x5mvo",
+    "timestamp": 1797097143901,
+    "timeStr": "14:39:03.901"
+  },
+  {
+    "origin": "server",
+    "rule": "FLY",
+    "reason": "",
+    "file": "server/anticheat/flyDetector.ts",
+    "error": "ERR_ANTICHEAT",
+    "cause": "Movimento rejeitado pelas regras físicas autoritativas do servidor.",
+    "blockPos": {
+      "x": -1,
+      "y": 40,
+      "z": 3
+    },
+    "playerPos": {
+      "x": -0.76,
+      "y": 41,
+      "z": 3.9
+    },
+    "condition": "VL: 4.0 | ",
+    "details": {
+      "category": "FLY",
+      "rule": "FLY",
+      "vl": 4
+    },
+    "id": "1797097141448_4pm6i",
+    "timestamp": 1797097141448,
+    "timeStr": "14:39:01.448"
+  }
+]
